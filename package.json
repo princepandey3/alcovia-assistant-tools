@@ -1,0 +1,14 @@
+{
+  "name": "alcovia-assistant-tools",
+  "version": "1.0.0",
+  "description": "Tool layer HTTP service for the Alcovia AI assistant",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
